@@ -1,0 +1,35 @@
+window.CajuCarbo = window.CajuCarbo || {};
+window.CajuCarbo.PRODUCTION_2025_DATA = {
+  source: "IBGE/PAM - SIDRA tabela 5457 - Resultado preliminar de 2025",
+  year: 2025,
+  records: [
+    {"uf":"BR","plantedArea":485948,"area":466049,"production":114749,"yield":246},
+    {"uf":"RO","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"AC","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"AM","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"RR","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"PA","plantedArea":1005,"area":1005,"production":705,"yield":701},
+    {"uf":"AP","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"TO","plantedArea":3,"area":3,"production":2,"yield":667},
+    {"uf":"MA","plantedArea":7683,"area":7683,"production":2650,"yield":345},
+    {"uf":"PI","plantedArea":77059,"area":74454,"production":14684,"yield":197},
+    {"uf":"CE","plantedArea":286637,"area":286569,"production":69319,"yield":242},
+    {"uf":"RN","plantedArea":90379,"area":73192,"production":19640,"yield":268},
+    {"uf":"PB","plantedArea":1959,"area":1959,"production":419,"yield":214},
+    {"uf":"PE","plantedArea":2212,"area":2182,"production":1894,"yield":868},
+    {"uf":"AL","plantedArea":691,"area":691,"production":701,"yield":1014},
+    {"uf":"SE","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"BA","plantedArea":18170,"area":18161,"production":4647,"yield":256},
+    {"uf":"MG","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"ES","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"RJ","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"SP","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"PR","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"SC","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"RS","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"MS","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"MT","plantedArea":150,"area":150,"production":88,"yield":587},
+    {"uf":"GO","plantedArea":null,"area":null,"production":null,"yield":null},
+    {"uf":"DF","plantedArea":null,"area":null,"production":null,"yield":null}
+  ]
+};
